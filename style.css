@@ -1,0 +1,66 @@
+main {
+  background-color: white;
+  width: 95%;
+  max-width: 1200px;
+  margin: 20px auto;
+}
+header {
+  background-color: green;
+  border-radius: 10px;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+a {
+  color: white;
+  text-decoration: none;
+  margin-top: 50px;
+  font-size: larger;
+}
+div {
+  background-color: white;
+  border-radius: 10px;
+  text-align: center;
+  color: black;
+}
+img {
+  max-width: 600px;
+  width: 100%;
+}
+h1 {
+  color: white;
+}
+body {
+  background-color: white;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.vizek {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+@media screen and (max-width: 500px) {
+  .vizek {
+    grid-template-columns: 1fr;
+  }
+}
+@media screen and (min-width: 501px) and (max-width:900px){
+    .vizek{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+h2 {
+  font-weight: bolder;
+}
+header h1 {
+  margin: 0;
+}
+nav {
+  margin-top: 10px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0;
+  font-weight: bold;
+}
